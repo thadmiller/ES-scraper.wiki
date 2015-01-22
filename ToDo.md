@@ -1,4 +1,4 @@
-* Aloshi's comments on https://github.com/elpendor/ES-scraper/issues/50
+* replace existing gamelist entry if it doesn't have desc/image
 * Either use, or clean out crc checks (archive.vg)
 * allow user to manually enter data when no match found
 ...
